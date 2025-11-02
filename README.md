@@ -32,9 +32,6 @@ The interactive dashboard visualizes workforce and attrition insights, focusing 
 | Avg. Review Score          | 4.089        | —                                |
 | Top Revenue Category       | Health & Beauty | 9.2% of total revenue          |
 
-### Monthly Revenue & Review Score Trends  
-Revenue bars with a review-score line show peak values in April, June, and August, with a dip around October.
-
 ### Average Review Score by Delivery Status  
 | Delivery Status | Avg. Review Score (Approx.) |
 |-----------------|-----------------------------|
@@ -72,7 +69,7 @@ Revenue bars with a review-score line show peak values in April, June, and Augus
 ## 🚀 How to Use This Repository  
 1. Clone or download the repository.  
 2. Open the cleaned Excel file (`hr_data.xlsx`) to inspect the dataset.  
-3. Open the Tableau file (`hr_analysis_dashboard.twb` or `.twbx`) to view or republish the visualization.  
+3. Open the Tableau file (`hr_dashboard.twb` or `.twbx`) to view or republish the visualization.  
 4. Use the insights to inform HR strategies, management decision-making, customer experience improvement, or broader workforce analytics.
 
 ---
